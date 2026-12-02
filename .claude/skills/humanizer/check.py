@@ -58,25 +58,6 @@ SPLIT_REFRAME = re.compile(
     r"|\b(?:doesn'?t|don'?t|isn'?t|wasn'?t|never)\s+\w+[^.?!]{0,50}[.?!]\s+(?:It|That|This|They)\s+\w+s?\b[^.?!]{0,50}[.?!])",
     re.I)
 
-# reading level: whole draft must score 5th grade or below (Flesch-Kincaid)
-MAX_GRADE = 5.0
-
-def syllables(word):
-    word = word.lower()
-    groups = re.findall(r"[aeiouy]+", word)
-    n = len(groups)
-    if word.endswith("e") and not word.endswith(("le", "ee")) and n > 1:
-        n -= 1
-    return max(n, 1)
-
-def fk_grade(text):
-    sentences = [s for s in re.split(r"[.!?]+|\n", text) if re.search(r"[A-Za-z]", s)]
-    words = re.findall(r"[A-Za-z']+", text)
-    if not sentences or not words:
-        return 0.0
-    syl = sum(syllables(w) for w in words)
-    return 0.39 * (len(words) / len(sentences)) + 11.8 * (syl / len(words)) - 15.59
-
 def check_line(n, line):
     hits = []
     low = line.lower()
@@ -112,21 +93,6 @@ def main():
     for m in SPLIT_REFRAME.finditer(text):
         snippet = " ".join(m.group(0).split())[:90]
         print(f'split negation reframe ("That\'s not X. That\'s Y."):  ->  {snippet}')
-        total += 1
-    # staccato: 3+ consecutive very short lines (<= 5 words, non-empty)
-    run = 0
-    for i, line in enumerate(lines, 1):
-        wc = len(line.split())
-        if 0 < wc <= 5:
-            run += 1
-            if run == 3:
-                print(f"line {i}: staccato stacking (3+ very short lines in a row)")
-                total += 1
-        else:
-            run = 0
-    grade = fk_grade(text)
-    if grade > MAX_GRADE:
-        print(f"reading level: grade {grade:.1f} (max {MAX_GRADE:.0f}). Use shorter words and shorter sentences.")
         total += 1
     print("")
     if total == 0:

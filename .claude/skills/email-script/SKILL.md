@@ -1,29 +1,33 @@
 ---
 name: email-script
-description: Turns an idea or raw material into a finished marketing email (subject lines, scannable body and a clear CTA), one email or a full sequence. Use when the user wants an email, a broadcast, a daily send, a newsletter, a launch or welcome sequence, or to turn an idea or post into an email.
+description: Turns an idea, outline or raw material into a finished marketing email in the user's voice, one email or a full sequence. Use when the user wants an email, a broadcast, a daily send, a newsletter, a welcome or launch sequence, or to turn an idea or post into an email.
 ---
 
 # email-script
 
-One email, written to one person, about one idea. For a sequence, write each email with this skill, in the order the brief sets.
+One email, written to one reader, about one idea. For a sequence, write each email with this skill, in the order the brief sets.
 
 ## Inputs (from the brief)
 
-- The idea and the user's material for it.
-- What it's promoting, if anything.
-- **Model (optional):** a past email, sequence or framework to model. It sets structure only, never wording.
+- The idea or outline, and any material the user gave for it. Follow the order of the user's notes or outline exactly; the order is their argument. Write the connections between the points so the email reads as one piece.
+- What it's promoting, if anything. The current offer is the source of truth.
+- Past emails, as examples of structure and style. Write their facts fresh in today's language. Why: they were written for older offers, in terms the user may have dropped.
 
-## The formula
+## How to write it
 
-- **Subject:** offer 3 short options, each giving the reader a clear reason to open. Keep them congruent with the email.
-- **Body:** deliver the one idea like you're talking to a single reader. Keep paragraphs short and put line breaks between them so it stays scannable. Bold a key line where it helps the point land — use it where it earns its place, not everywhere.
-- **Offer:** when there's something to sell, introduce it in the reader's terms and end with one clear CTA on its own line.
-- **PS (optional):** a short line that adds a new angle or points back to the offer.
+1. Find the one idea of the email. Every line either moves the reader toward that idea and the pitch, or it comes out. Other stories, lessons and examples in the material, even related ones, are for other emails. Why: a reader can follow one idea and act on it; a second idea splits their attention and the email stops converting.
+2. Write it the way your model reads: one person talking to one reader, sentences that connect, each idea explained enough that a stranger gets why it matters to them.
+3. Keep the user's best lines from their material in their words where they fit. Write the rest yourself, in their voice.
+4. When there's something to sell, tie the pitch to what the email just taught and end with one clear CTA on its own line.
+5. Write the subject and preview last, short enough to show in full on a phone. If the user has proven subject line formats or swipe examples, build every option on them. Why: tested formats beat subject lines made up from the email's content.
 
 ## Rules
 
-- The author's material (sales pages, scripts, notes) supplies the meaning and feeling — write fresh sentences that deliver them.
-- Leave prices out of emails and send readers to the sales page for them. The one exception is a super-cheap offer, where the low price is itself the hook.
-- Never invent facts, proof, or offer details. Anything missing gets a flagged gap (e.g. `[GAP: need the link]`).
+- Leave prices out unless the user's notes include one.
+- Never invent facts, proof or offer details. Flag anything missing as `[GAP: ...]`.
 - Event emails spell out the full date AND time, sign-off included.
-- Length is whatever the idea needs.
+- Length is whatever the one point needs. Shorter is fine.
+
+## Check
+
+Read the draft next to your model. If it doesn't read as well, rewrite before delivering.

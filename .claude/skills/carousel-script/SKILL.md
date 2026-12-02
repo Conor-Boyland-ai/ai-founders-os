@@ -30,7 +30,7 @@ Pick the one that fits the material. Don't blend them.
 
 ## Writing rules
 
-- The author's material supplies the meaning — write fresh slides that deliver it. Where material is missing, flag the gap — never invent facts, numbers, or results.
+- Pull the lines from the author's material that make each slide's point most clearly, keep them in their words, and build the slides around them. Where material is missing, flag the gap — never invent facts, numbers, or results.
 - Default when the source is a longer piece (an email, a Substack post, a transcript): distill the one key point first and write only around that. The source is raw material, not a script to compress. A brief that asks for more ("cover all 7 tips") overrides this — the brief always wins.
 - One carousel = one idea. Slide count is whatever that idea needs — a 3-slide carousel that lands beats a 10-slide carousel that rambles.
 - Hard limit: 10 slides. Instagram's publishing API drops anything past slide 10 when posting through a scheduler. This is a publishing limit, not a target.
