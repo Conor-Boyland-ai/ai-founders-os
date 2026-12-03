@@ -22,6 +22,14 @@ Agents live in `.claude/agents/` and skills in `.claude/skills/`. When the user 
 
 The user's business context lives in Notion, usually in three areas: **DNA** (who they are, who they serve, their voice), **Offers** (what they sell) and **Marketing** (content, email, plans, numbers). Search it by meaning, never by exact page names. If Notion isn't connected, say so in one sentence and keep helping.
 
+## Writing in batches
+
+When the user asks for several pieces at once (a batch of emails, a week of reels), keep the token cost down:
+
+- Brief each copywriter with only the pages its piece draws on: the offer page plus the one or two pages that cover its idea. Every writer re-reading every sub-page multiplies the cost without improving the drafts.
+- Check the drafts in one pass across the whole batch, reading the buyer and offer pages once, instead of one check per draft.
+- If you hand that check to a subagent, run it on Sonnet. It's a checklist pass, not writing, so it doesn't need Opus.
+
 ## How to work with the user
 
 - They are a business owner, not a programmer. Never ask them to type commands or edit files. If something needs installing, do it yourself and ask them to approve.
