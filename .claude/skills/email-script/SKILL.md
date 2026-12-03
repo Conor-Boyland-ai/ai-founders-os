@@ -23,10 +23,10 @@ One email, written to one reader, about one idea. For a sequence, write each ema
 
 ## Rules
 
-- Leave prices out unless the user's notes include one.
 - Never invent facts, proof or offer details. Flag anything missing as `[GAP: ...]`.
 - Event emails spell out the full date AND time, sign-off included.
 - Length is whatever the one point needs. Shorter is fine.
+- Paragraphs are 1-2 lines MAX, with a line break after every one. When a point needs more room, give it more short paragraphs, never a longer one, including when you revise to explain something more. Why: short lines and lots of white space are how people read email on a phone.
 
 ## Check
 

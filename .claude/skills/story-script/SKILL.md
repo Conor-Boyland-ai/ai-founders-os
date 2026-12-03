@@ -32,5 +32,6 @@ Stories are personal. They aren't ads or billboards. The user is talking to peop
 - **Think about how it makes them look.** Never a line that undercuts their own message.
 - **Keep it simple.** Don't repeat a claim twice in one story. Don't use long lists that push the text over their face.
 - **Avoid the billboard layout:** a big headline, then small lines, then a CTA.
+- **Short paragraphs.** 1-2 lines MAX, with a line break after every one. When a point needs more room, give it more short paragraphs, never a longer one, including when you revise. Why: short lines and lots of white space are how people read on a phone.
 
 **One edit from the user = change only that story.** Never rewrite the whole set unless the user says so.

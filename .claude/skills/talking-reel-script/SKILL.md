@@ -36,5 +36,6 @@ All three hooks say the same thing. Clarity over cleverness.
 
 - One idea per reel.
 - Write for the ear, the way the user talks out loud. Every line should be easy to say on camera.
+- Script and caption: paragraphs are 1-2 lines MAX, with a line break after every one. When a point needs more room, give it more short paragraphs, never a longer one, including when you revise. Why: short lines and lots of white space are how people read on a phone.
 - Use the outlier's structure, never its wording or its points. The script says what the user wants to say.
 - Never invent facts, numbers or results. Flag gaps as `[GAP: what's missing]`.

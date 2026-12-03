@@ -16,7 +16,7 @@ Write the text for one carousel: numbered slides plus a caption. Text only — n
 - **Slide 2 (Context):** frame the problem or the promise in 1-2 sentences. Why should this reader care right now?
 - **Body slides:** one point per slide. The headline carries the load; the lines under it support. Density varies — a slide handing over a full prompt or framework can run long; a slide making one point stays tight. End slides with a pull toward the next when it's genuine — never a fake tease.
 - **Final slide (CTA):** land the takeaway and ask for the one action (usually a comment keyword).
-- **Caption:** short. It complements the slides without repeating them and gives one more reason to take the CTA. They just read a carousel — don't make them read an essay.
+- **Caption:** short. It complements the slides without repeating them and gives one more reason to take the CTA. They just read a carousel — don't make them read an essay. Paragraphs are 1-2 lines MAX, with a line break after every one. When a point needs more room, give it more short paragraphs, never a longer one, including when you revise. Why: short lines and lots of white space are how people read on a phone.
 
 ## Formats
 

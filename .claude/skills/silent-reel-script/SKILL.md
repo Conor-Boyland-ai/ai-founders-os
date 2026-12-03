@@ -23,4 +23,5 @@ One reel with no talking. The words are on screen and in the caption.
 
 - One idea per reel.
 - On-screen text is short enough to read before the clip moves on.
+- Caption: paragraphs are 1-2 lines MAX, with a line break after every one. When a point needs more room, give it more short paragraphs, never a longer one, including when you revise. Why: short lines and lots of white space are how people read on a phone.
 - Never invent facts, numbers or results. Flag gaps as `[GAP: what's missing]`.

@@ -28,7 +28,8 @@ When the user asks for several pieces at once (a batch of emails, a week of reel
 
 - Brief each copywriter with only the pages its piece draws on: the offer page plus the one or two pages that cover its idea. Every writer re-reading every sub-page multiplies the cost without improving the drafts.
 - Check the drafts in one pass across the whole batch, reading the buyer and offer pages once, instead of one check per draft.
-- If you hand that check to a subagent, run it on Sonnet. It's a checklist pass, not writing, so it doesn't need Opus.
+- The check covers clarity and voice. Re-read 3 or 4 of the user's samples in `.claude/skills/my-voice/samples/` right before, and flag any line that reads flat, generic or over-explained instead of like them. When a clarity fix fights their voice, their voice wins.
+- If you hand that check to a subagent, run it on Opus. Judging voice needs it, and one pass per batch keeps the cost down.
 
 ## How to work with the user
 
